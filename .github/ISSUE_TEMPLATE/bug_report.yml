@@ -1,0 +1,47 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Computer and operating system
+      placeholder: "Mac mini, macOS 26.1  /  Windows 11 24H2"
+    validations:
+      required: true
+  - type: input
+    id: streamdeck
+    attributes:
+      label: Stream Deck app version and device
+      placeholder: "7.1, Stream Deck +"
+  - type: input
+    id: firetv
+    attributes:
+      label: Fire TV model and software version
+      description: On the Fire TV, Settings → My Fire TV → About shows the model (for example "Fire TV Stick 4K Max") and the Fire OS and software version.
+      placeholder: "Fire TV Stick 4K Max (2nd Gen), Fire OS 8.1.3.2"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Plugin log
+      description: |
+        Attach or paste the latest file from:
+        macOS: ~/Library/Application Support/com.elgato.StreamDeck/Plugins/com.johnlee.firetvremote.sdPlugin/logs/
+        Windows: %APPDATA%\Elgato\StreamDeck\Plugins\com.johnlee.firetvremote.sdPlugin\logs\
+      render: text
