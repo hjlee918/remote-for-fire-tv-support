@@ -1,6 +1,6 @@
 # Remote for Fire TV
 
-Support page for **Remote for Fire TV**, a Stream Deck plugin by Artifex that controls Amazon Fire TV devices: Fire TV Sticks, the Fire TV Cube and TVs with Fire TV built in. Every remote button, your apps with their own icons, what's playing, power and volume, and Stream Deck + dials. Available on the Elgato Marketplace.
+Support page for **Remote for Fire TV**, a Stream Deck plugin by Artifex that controls Amazon Fire TV devices: Fire TV Sticks, the Fire TV Cube and TVs with Fire TV built in. Every remote button, your apps with their own icons, what's playing, power, and Stream Deck + dials. Available on the Elgato Marketplace.
 
 ## Get help
 
@@ -30,24 +30,24 @@ On older Fire TVs, Developer Options is already in My Fire TV: skip step 2.
 
 1. Drag any **Remote for Fire TV** action onto a key, for example **Remote Button**.
 2. In its settings, click **Search**, choose your Fire TV and click **Pair**. If nothing is found, type its IP address and click **Search** again. The IP address is in **Settings → My Fire TV → About → Network**.
-3. The TV shows **"Allow USB debugging?"**. Tick **Always allow from this computer** and choose **OK**. You won't be asked again.
+3. The TV shows **"Allow USB debugging?"**. Choose **OK** (tick **Always allow from this computer** first, if it's offered). You won't be asked again.
 4. Choose what the key does. Add more keys for other actions; they all share the pairing.
 
 **More than one Fire TV?** Click **Add a Fire TV** in any key's settings and pair it the same way. Each key or dial then has a **Control** menu for choosing its Fire TV; the first one paired is the default.
 
-**To turn the TV on and off with the Fire TV**, keep **HDMI CEC Device Control** on (Settings → Display & Sounds). Volume keys on a stick or Cube also work through HDMI-CEC (or the Cube's infrared), controlling your TV or soundbar.
+**To turn the TV on and off with the Fire TV**, keep **HDMI CEC Device Control** on (Settings → Display & Sounds).
 
 ## The actions
 
 | Action | What it does |
 |---|---|
-| **Remote Button** | Any button of the Fire TV remote: arrows, Select, Back, Home, Menu, Settings, Search, your apps, recent apps, playback, subtitles, volume, mute and numbers; on TVs with Fire TV built in also the inputs, Live TV, guide and channels. Can also type text into a search box or open a link (for example a YouTube video). Optional **Hold** and **Double press** commands. |
+| **Remote Button** | Any button of the Fire TV remote: arrows, Select, Back, Home, Menu, Settings, Search, your apps, recent apps, playback, subtitles and numbers; on TVs with Fire TV built in also volume, mute, the inputs, Live TV, guide and channels. Can also type text into a search box or open a link (for example a YouTube video). Optional **Hold** and **Double press** commands. |
 | **Power** | Power on / off, power on, or power off. A green dot shows while the Fire TV is on. |
-| **Volume** | Volume up or down (hold to repeat), mute, or (TVs with Fire TV built in) a set level. On those TVs the key shows the volume. |
+| **Volume** | For TVs with Fire TV built in: volume up or down (hold to repeat), mute, or a set level. The key shows the volume. |
 | **Open App** | Opens an app installed on your Fire TV, or a YouTube video or link. The key shows the app's icon, with a bar while it's on screen. |
 | **Now Playing** | Shows the app, the title, the time and whether it's playing. Press to play or pause; hold to go back to the app. |
 | **Input** | HDMI 1–4, Live TV or the input list, on TVs with Fire TV built in. |
-| **TV Dial** (Stream Deck +) | Volume, navigation, playback (with what's playing on the touch strip), your apps, fast scrolling, or channels. |
+| **TV Dial** (Stream Deck +) | Navigation, playback (with what's playing on the touch strip), your apps or fast scrolling; on TVs with Fire TV built in also volume and channels. |
 
 ## Troubleshooting
 
@@ -58,6 +58,7 @@ On older Fire TVs, Developer Options is already in My Fire TV: skip step 2.
 - **Keys say "Fire TV is off" while it's on:** its IP address may have changed. Reserve a fixed IP address for it in your router, then click **Forget** and pair again.
 - **Power on doesn't work after a long time asleep:** a Fire TV in deep sleep leaves the network. Press a button on its remote once; a Fire TV on Ethernet may also wake with Wake-on-LAN.
 - **The TV doesn't turn off or on with the Fire TV:** turn on **HDMI CEC Device Control** on the Fire TV, and the HDMI-CEC setting on your TV (each brand names it differently, for example Anynet+, Bravia Sync or SimpLink).
+- **Volume says "TVs only":** Fire TV Sticks and the Cube don't let their volume be changed this way, so use your TV's or soundbar's volume.
 - **Now Playing shows nothing while something plays:** the app on screen doesn't report what it plays. Most video and music apps do.
 - **An app shows a tile with its initials instead of its icon:** some apps store their icon in a way the plugin can't read. The key still opens the app.
 - **Windows asks whether to allow network access:** choose **Allow** so the plugin can find and control your Fire TV on your local network.
